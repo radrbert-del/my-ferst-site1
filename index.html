@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undertale — подробная фан‑страница</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0a0d16;
+      --panel:#121a2f;
+      --accent:#ff6b6b;
+      --accent2:#ffd166;
+      --text:#e6ecff;
+      --muted:#b8c6ff;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto;
+      background:linear-gradient(180deg,#090c14,#0d1220,#090c14);
+      color:var(--text);
+      line-height:1.75;
+      scroll-behavior:smooth;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    /* animations */
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+    header{position:sticky;top:0;z-index:10;background:rgba(10,13,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.04)}
+    .nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 22px}
+    .logo{font-family:'Press Start 2P';font-size:15px;color:var(--accent)}
+    nav a{color:var(--text);text-decoration:none;font-size:14px;margin-left:14px;opacity:.9}
+    nav a:hover{opacity:1}
+
+    .page{max-width:1100px;margin:auto;padding:40px 22px}
+    section{margin-bottom:70px;animation:fadeIn .7s ease both}
+    h1{font-family:'Press Start 2P';font-size:36px;color:var(--accent);margin:0 0 16px}
+    h2{color:var(--accent2);margin-top:0}
+    p{color:var(--muted)}
+
+    .panel{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));padding:26px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+
+    /* Image styling */
+    .img-block{margin:26px 0;text-align:center;display:block}
+    .img-wrap{
+      display:inline-block;
+      border-radius:18px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.06);
+      background:radial-gradient(circle at top,rgba(255,255,255,.08),rgba(255,255,255,.01));
+      box-shadow:0 20px 60px rgba(0,0,0,.7);
+      transition:transform .45s ease, box-shadow .45s ease;
+    }
+    .img-wrap:hover{
+      transform:translateY(-10px) scale(1.01);
+      box-shadow:0 30px 80px rgba(0,0,0,.85);
+    }
+    .img-wrap:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(0,0,0,.7)}
+    .img-wrap img{display:block;max-width:100%;height:auto;vertical-align:middle}
+    .img-caption{font-size:13px;color:var(--muted);margin-top:8px}
+
+    .char-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+    .char{
+      background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+      padding:16px;border-radius:16px;
+      box-shadow:0 10px 30px rgba(0,0,0,.5);
+      position:relative;overflow:hidden;
+    }
+    .char::before{
+      content:"";
+      position:absolute;inset:0;
+      background:linear-gradient(120deg,transparent,rgba(255,107,107,.12),transparent);
+      opacity:0;transition:.4s;
+    }
+    .char:hover::before{opacity:1}
+    .char b{
+      display:inline-block;
+      font-family:'Press Start 2P';
+      font-size:12px;
+      color:var(--accent);
+      margin-bottom:10px;
+      letter-spacing:1px;
+    }
+    .char b{display:block;font-weight:700;margin-bottom:6px;color:var(--text)}
+
+    .links a{display:inline-block;margin:8px 10px 0 0;background:rgba(255,255,255,.04);padding:10px 14px;border-radius:12px;color:var(--text);text-decoration:none}
+
+    footer{margin-top:30px;text-align:center}
+    #toTop{margin-top:26px;padding:12px 18px;font-weight:700;border:0;border-radius:18px;background:linear-gradient(90deg,#76b2ff,#bde0fe);cursor:pointer;color:#08121a}
+
+    @media(max-width:900px){.page{padding:24px 16px}.nav{padding:10px 16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">UNDERTALE</div>
+    <nav>
+      <a href="#about">Об игре</a>
+      <a href="#story">Сюжет</a>
+      <a href="#gameplay">Геймплей</a>
+      <a href="#chars">Персонажи</a>
+      <a href="#music">Музыка</a>
+      <a href="#endings">Концовки</a>
+      <a href="#links">Ссылки</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+
+<section id="about">
+  <h1>UNDERTALE</h1>
+  <p>Undertale — инди‑RPG, созданная Тоби Фоксом и выпущенная в 2015 году. Игра получила культовый статус благодаря необычному повествованию, юмору, эмоциональной глубине и возможности проходить игру, не убивая врагов.</p>
+  <p>Проект вдохновлён классическими JRPG, но намеренно ломает их правила, заставляя игрока задуматься о морали, ответственности и последствиях собственных решений.</p>
+
+  <!-- 1. первая картинка: под описанием игры -->
+  <div class="img-block">
+    <span class="img-wrap">
+      <img src="https://i.pinimg.com/1200x/d9/50/12/d95012a4d122718e2474b72400466367.jpg" alt="Undertale art" loading="lazy">
+    </span>
+    <div class="img-caption">Арт, передающий атмосферу мира Подземелья</div>
+  </div>
+</section>
+
+<section id="story" class="panel">
+  <h2>Сюжет и мир</h2>
+  <p>По сюжету ребёнок падает в Подземелье — мир, где монстры были изгнаны людьми много лет назад. Чтобы выбраться наружу, герою предстоит пройти через различные области, познакомиться с их обитателями и сделать множество выборов.</p>
+  <p>История подаётся постепенно: через диалоги, окружение, музыку и скрытые детали. Undertale часто обращается напрямую к игроку, разрушая четвёртую стену и заставляя задуматься о природе видеоигр.</p>
+</section>
+
+<section id="gameplay" class="panel">
+  <h2>Геймплей</h2>
+  <p>Бои в Undertale пошаговые, но защита реализована в виде мини‑игры, где игрок управляет сердцем и уклоняется от атак. Вместо стандартного убийства врагов можно использовать действия (Act) и пощаду (Mercy).</p>
+  <p>Игра активно подстраивается под стиль прохождения. Даже перезапуск или сохранения могут быть замечены персонажами.</p>
+
+  <!-- 2. вторая картинка: после описания геймплея -->
+  <div class="img-block">
+    <span class="img-wrap">
+      <img src="https://newcdn.igromania.ru/mnt/articles/1/d/c/4/b/a/27602/892e8360320aa85e_original.jpg" alt="Undertale gameplay" loading="lazy">
+    </span>
+    <div class="img-caption">Пример боя и сцены из игры — мини‑игры защиты и взаимодействия</div>
+  </div>
+</section>
+
+<section id="chars" class="panel">
+  <h2>Персонажи</h2>
+  <p>Персонажи Undertale запоминаются не внешностью, а характером и развитием:</p>
+  <div class="char-list">
+    <div class="char"><b>Frisk</b>Главный герой, через которого игрок влияет на мир.</div>
+    <div class="char"><b>Flowey</b>Манипулятивный персонаж, знающий больше, чем кажется.</div>
+    <div class="char"><b>Toriel</b>Заботливая хранительница Руин.</div>
+    <div class="char"><b>Sans</b>Комедийный персонаж с философской глубиной.</div>
+    <div class="char"><b>Papyrus</b>Оптимист и мечтатель.</div>
+    <div class="char"><b>Undyne</b>Воин с сильным чувством справедливости.</div>
+    <div class="char"><b>Alphys</b>Застенчивый учёный.</div>
+    <div class="char"><b>Asgore</b>Король монстров.</div>
+  </div>
+
+  <!-- 3. третья картинка: под всеми героями -->
+  <div class="img-block">
+    <span class="img-wrap">
+      <img src="https://i.pinimg.com/736x/3a/1d/74/3a1d742d617f516e769436be77b872b9.jpg" alt="All Undertale characters" loading="lazy">
+    </span>
+    <div class="img-caption">Собранные вместе главные персонажи</div>
+  </div>
+</section>
+
+<section id="music" class="panel">
+  <h2>Музыка</h2>
+  <p>Саундтрек полностью написан Тоби Фоксом. Музыка динамически подчёркивает настроение сцен и персонажей. Некоторые темы имеют несколько версий и меняются в зависимости от пути игрока.</p>
+</section>
+
+<section id="endings" class="panel">
+  <h2>Концовки</h2>
+  <ul>
+    <li><b>Pacifist</b> — мирное прохождение и лучший финал.</li>
+    <li><b>Neutral</b> — зависит от частичных решений.</li>
+    <li><b>Genocide</b> — самый мрачный путь с сильным психологическим эффектом.</li>
+  </ul>
+
+  <!-- 4. четвёртая картинка: в конце, перед ссылками -->
+  <div class="img-block">
+    <span class="img-wrap">
+      <img src="https://readrate.com/img/pictures/basic/285/28589/28589/w816-50655b18.jpg" alt="Final scene" loading="lazy">
+    </span>
+    <div class="img-caption">Иллюстрация, отражающая эмоциональное завершение</div>
+  </div>
+</section>
+
+<section id="links" class="panel">
+  <h2>Полезные ссылки</h2>
+  <div class="links">
+    <a href="https://undertale.com/" target="_blank" rel="noopener">Официальный сайт</a>
+    <a href="https://store.steampowered.com/app/391540/Undertale/" target="_blank" rel="noopener">Steam</a>
+    <a href="https://undertale.fandom.com/" target="_blank" rel="noopener">Wiki</a>
+    <a href="https://tobyfox.bandcamp.com/" target="_blank" rel="noopener">Саундтрек</a>
+  </div>
+</section>
+
+<footer>
+  <button id="toTop">▲ Наверх</button>
+</footer>
+
+</main>
+
+<script>
+  document.getElementById('toTop').onclick = ()=>window.scrollTo({top:0,behavior:'smooth'});
+</script>
+</body>
+</html>
